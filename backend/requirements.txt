@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+sqlalchemy
+asyncpg
+pandas
+python-multipart
+psycopg2-binary
+scikit-learn
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
+sentence-transformers
